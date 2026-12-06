@@ -1,0 +1,29 @@
+# Python environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Local SQLite database & backups (do not commit personal scan records)
+aegis.db
+*.db
+*.sqlite
+*.sqlite3
+backup/
+
+# Secrets & environment variables
+.env
+.env.*
+*.key
+*.pem
+
+# Generated reports & OS artifacts
+*.pdf
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
